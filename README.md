@@ -1,16 +1,31 @@
-## Hi there 👋
+## 👤 S Sathyawaheesvaran | Cybersecurity (Red & Blue Team)
 
-<!--
-**ssathya010101-sec-ops/ssathya010101-sec-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔐 Cybersecurity professional with hands-on experience across both
+offensive security (vulnerability assessment, penetration testing labs)
+and defensive security (SOC operations, SIEM-based detection, and
+incident response).
 
-Here are some ideas to get you started:
+### 🧠 Areas of Interest
+- Security Operations & Incident Response (SOC)
+- Vulnerability Assessment & Penetration Testing
+- Web & Network Security
+- Digital Forensics & Investigations
+- Phishing, BEC & Threat Analysis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tools & Skills
+- Linux, Windows, Bash, Python, Java
+- ELK Stack (SIEM), MITRE ATT&CK
+- Nmap, Burp Suite, Metasploit
+- Wireshark, Kali Linux, Git, Docker (basic)
+
+### 📂 What you'll find here
+- SIEM detection & incident response labs
+- Penetration testing and vulnerable lab environments
+- CTF writeups (TryHackMe / Hack The Box)
+- Security automation scripts & research notes
+
+⚠️ **Disclaimer**  
+All content is for educational purposes and authorized testing only.
+
+
+
